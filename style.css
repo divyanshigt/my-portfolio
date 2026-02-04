@@ -441,20 +441,21 @@ border: none;
    transform: translateX(-50%) scale(1.05);
 }
 #project1{
+    background-image: url(./images/canva.png);
     
-    background-image: url(./images/1st.png);
 }
 #project2{
     margin-left: 120px;
-    background-image: url(./images/2nd.png);
+    background-image: url(./images/1st.png);
+    
 }
 #project3{
+    background-image: url(./images/2nd.png);
     
-    background-image: url(./images/3rd.png);
 }
 #project4{
     margin-left: 120px;
-    background-image: url(./images/canva.png);
+    background-image: url(./images/3rd.png);
 }
 @media (max-width:1300px){
     .page-header{
